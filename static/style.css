@@ -1,0 +1,146 @@
+/* ----------- TEMA OSCURO ARMONIZADO ----------- */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #2e2828 !important;  /* gris oscuro */
+    background-image: none !important;     /* por si Bootstrap agrega algo */
+}
+
+/* Centra el contenedor principal y evita el fondo blanco del body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+
+/* Contenedor principal */
+.container {
+    background-color: #1a1a1a;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+/* Título */
+h1 {
+    color: #9de39b;
+    font-weight: 600;
+}
+
+/* Input de texto */
+form input[type="text"] {
+    background-color: #222;
+    border: 1px solid #4caf50;
+    color: #fff;
+    border-radius: 8px;
+}
+
+form input[type="text"]:focus {
+    outline: none;
+    border-color: #81c784;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.3);
+}
+
+/* Botón principal */
+.btn-primary {
+    background-color: #43a047 !important;
+    border-color: #43a047 !important;
+    border-radius: 8px;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background-color: #388e3c !important;
+}
+
+/* Botón eliminar */
+.btn-danger {
+    background-color: #d32f2f !important;
+    border-color: #d32f2f !important;
+    border-radius: 8px;
+}
+
+.btn-danger:hover {
+    background-color: #b71c1c !important;
+}
+
+/* Filtros */
+.btn-outline-primary {
+    color: #a5d6a7 !important;
+    border-color: #4caf50 !important;
+    border-radius: 8px;
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: #4caf50 !important;
+    color: #121212 !important;
+}
+
+.btn-primary {
+    border-radius: 8px;
+}
+
+/* Card (fondo blanco que tenías) */
+.card,
+.card-body {
+    background-color: #1e1e1e !important;
+    border: none !important;
+}
+
+/* Lista de tareas */
+.list-group-item {
+    background-color: #222 !important;
+    border: 1px solid #333 !important;
+    color: #e0e0e0 !important;
+}
+
+.list-group-item:hover {
+    background-color: #2a2a2a !important;
+}
+
+/* Checkbox */
+.form-check-input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #66bb6a;
+}
+
+/* Tareas completadas */
+.text-decoration-line-through {
+    text-decoration-thickness: 2px;
+    color: #888 !important;
+}
+
+/* Alertas */
+.alert-success {
+    background-color: #1b5e20 !important;
+    color: #a5d6a7 !important;
+    border-radius: 8px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #333;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #4caf50;
+}
+
+/* --- Evita que quede un recuadro vacío tras cerrar la alerta --- */
+.alert {
+    transition: opacity 0.3s ease, margin 0.3s ease, padding 0.3s ease;
+}
+
+/* Cuando Bootstrap la oculta (ya no tiene .show), la eliminamos del flujo */
+.alert.fade:not(.show) {
+    display: none !important;
+}
